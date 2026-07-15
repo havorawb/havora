@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="resources/images/Logo.png" alt="WorldForge" width="110">
+<img src="resources/images/Logo.png" alt="Havora" width="110">
 
-# WorldForge
+# Havora
 
 ### El espacio de trabajo del escritor de ficción
 
@@ -10,7 +10,7 @@
 
 <br>
 
-[**⬇️ Descargar gratis**](https://github.com/worldforgesupport/worldforge/releases/latest) &nbsp;&nbsp;&nbsp; [**⭐ Obtener Premium**](https://worldforge.lemonsqueezy.com/checkout/buy/65a2b81a-70e9-4380-8de4-9b85c833f96d)
+[**⬇️ Descargar gratis**](https://github.com/havorawb/havora/releases/latest) &nbsp;&nbsp;&nbsp; [**⭐ Obtener Premium**](https://havorawb.github.io/checkout.html)
 
 <br>
 
@@ -22,11 +22,11 @@
 
 Escribir una novela es fácil de empezar y difícil de terminar. El problema casi nunca es la inspiración — es la organización. Los personajes en un cuaderno, las escenas en otro archivo, la trama en tu cabeza.
 
-**WorldForge pone todo en el mismo lugar.** Tus personajes, tus locaciones, tu worldbuilding y tu manuscrito — conectados entre sí, en una sola aplicación. Sin la nube. Tus archivos en tu computadora.
+**Havora pone todo en el mismo lugar.** Tus personajes, tus locaciones, tu worldbuilding y tu manuscrito — conectados entre sí, en una sola aplicación. Sin la nube. Tus archivos en tu computadora.
 
 ---
 
-## Lo que incluye WorldForge
+## Lo que incluye Havora
 
 ### ✍️ Escribe con contexto siempre a la mano
 
@@ -61,7 +61,7 @@ Escribir una novela es fácil de empezar y difícil de terminar. El problema cas
 
 ### 🤖 IA integrada *(opcional — usa tu propia clave de API)*
 
-Compatible con **OpenAI**, **Google Gemini** y **Anthropic Claude**. WorldForge conecta directamente con el proveedor que elijas — tus textos nunca pasan por servidores propios.
+Compatible con **OpenAI**, **Google Gemini** y **Anthropic Claude**. Havora conecta directamente con el proveedor que elijas — tus textos nunca pasan por servidores propios.
 
 Sugerencias de personajes y locaciones · Revisión de estilo · Preguntas sobre el capítulo · Sinónimos en el editor
 
@@ -85,13 +85,13 @@ Sugerencias de personajes y locaciones · Revisión de estilo · Preguntas sobre
 
 <br>
 
-> WorldForge Free es ideal para empezar tu primera novela. Cuando tu proyecto crezca — o cuando empieces el segundo — Premium lo hace sin límites.
+> Havora Free es ideal para empezar tu primera novela. Cuando tu proyecto crezca — o cuando empieces el segundo — Premium lo hace sin límites.
 
 <br>
 
 <div align="center">
 
-[**⭐ Obtener WorldForge Premium**](https://worldforge.lemonsqueezy.com/checkout/buy/65a2b81a-70e9-4380-8de4-9b85c833f96d)
+[**⭐ Obtener Havora Premium**](https://havorawb.github.io/checkout.html)
 
 *Suscripción mensual o anual · Activación instantánea con clave de licencia*
 
@@ -102,11 +102,11 @@ Sugerencias de personajes y locaciones · Revisión de estilo · Preguntas sobre
 ## Instalación
 
 1. Descarga el instalador desde la sección [Releases](../../releases/latest)
-2. Ejecuta `WorldForgeSetup-1.1.0.exe`
-3. **Si Windows muestra una advertencia de SmartScreen** ("Windows protegió su PC"), haz clic en **"Más información"** → **"Ejecutar de todas formas"**. WorldForge no tiene firma digital de pago todavía — la advertencia es normal en apps nuevas independientes.
+2. Ejecuta `HavoraSetup-1.1.0.exe`
+3. **Si Windows muestra una advertencia de SmartScreen** ("Windows protegió su PC"), haz clic en **"Más información"** → **"Ejecutar de todas formas"**. Havora no tiene firma digital de pago todavía — la advertencia es normal en apps nuevas independientes.
 4. Sigue el asistente de instalación
 
-> La app se instala en tu carpeta de usuario (`%LocalAppData%\Programs\WorldForge`) y **no requiere permisos de administrador**.
+> La app se instala en tu carpeta de usuario (`%LocalAppData%\Programs\Havora`) y **no requiere permisos de administrador**.
 
 ---
 
@@ -123,7 +123,7 @@ No requiere instalación de dependencias adicionales.
 | Versión | Fecha | Destacado |
 |:--|:--|:--|
 | [**1.1.0**](../../releases/tag/v1.1.0) | Jul 2026 | Actualizador integrado — descarga e instala sin salir de la app · Instalación sin permisos de administrador · Correcciones de navegación en fichas del mapa |
-| [**1.0.0**](../../releases/tag/v1.0.0) | Jul 2026 | Lanzamiento de WorldForge |
+| [**1.0.0**](../../releases/tag/v1.0.0) | Jul 2026 | Lanzamiento de Havora |
 
 ---
 
@@ -131,11 +131,11 @@ No requiere instalación de dependencias adicionales.
 
 ¿Tienes una pregunta, encontraste un error o tienes una sugerencia?
 
-- 📧 **worldforge.support@gmail.com**
+- 📧 **havora.support@gmail.com**
 - 🐛 [Abrir un issue](../../issues)
 
 ---
 
 <div align="center">
-<sub>WorldForge es software propietario. La descarga es gratuita para uso personal. El Plan Premium desbloquea contenido ilimitado y funciones avanzadas mediante licencia de pago.</sub>
+<sub>Havora es software propietario. La descarga es gratuita para uso personal. El Plan Premium desbloquea contenido ilimitado y funciones avanzadas mediante licencia de pago.</sub>
 </div>
