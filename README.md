@@ -4,7 +4,7 @@
 
 # Havora
 
-### El espacio de trabajo del escritor de ficción
+### El hogar de tu imaginación
 
 **Planifica tu mundo · Escribe tu historia · Sigue tu progreso**
 
@@ -14,7 +14,7 @@
 
 <br>
 
-![Windows](https://img.shields.io/badge/Windows-10%2F11%20·%2064bit-0078D4?style=flat-square&logo=windows&logoColor=white) &nbsp; ![Versión](https://img.shields.io/badge/versión-1.1.0-c9a84c?style=flat-square) &nbsp; ![Licencia](https://img.shields.io/badge/licencia-propietaria-4a4a4a?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-10%2F11%20·%2064bit-0078D4?style=flat-square&logo=windows&logoColor=white) &nbsp; ![Versión](https://img.shields.io/badge/versión-1.0.0-c9a84c?style=flat-square) &nbsp; ![Licencia](https://img.shields.io/badge/licencia-propietaria-4a4a4a?style=flat-square)
 
 </div>
 
@@ -102,7 +102,7 @@ Sugerencias de personajes y locaciones · Revisión de estilo · Preguntas sobre
 ## Instalación
 
 1. Descarga el instalador desde la sección [Releases](../../releases/latest)
-2. Ejecuta `HavoraSetup-1.1.0.exe`
+2. Ejecuta `HavoraSetup-1.0.0.exe`
 3. **Si Windows muestra una advertencia de SmartScreen** ("Windows protegió su PC"), haz clic en **"Más información"** → **"Ejecutar de todas formas"**. Havora no tiene firma digital de pago todavía — la advertencia es normal en apps nuevas independientes.
 4. Sigue el asistente de instalación
 
@@ -122,8 +122,7 @@ No requiere instalación de dependencias adicionales.
 
 | Versión | Fecha | Destacado |
 |:--|:--|:--|
-| [**1.1.0**](../../releases/tag/v1.1.0) | Jul 2026 | Actualizador integrado — descarga e instala sin salir de la app · Instalación sin permisos de administrador · Correcciones de navegación en fichas del mapa |
-| [**1.0.0**](../../releases/tag/v1.0.0) | Jul 2026 | Lanzamiento de Havora |
+| [**1.0.0**](../../releases/tag/v1.0.0) | Jul 2026 | Lanzamiento inicial de Havora |
 
 ---
 
