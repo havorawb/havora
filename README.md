@@ -14,7 +14,7 @@
 
 <br>
 
-![Windows](https://img.shields.io/badge/Windows-10%2F11%20·%2064bit-0078D4?style=flat-square&logo=windows&logoColor=white) &nbsp; ![Versión](https://img.shields.io/badge/versión-1.0.0-c9a84c?style=flat-square) &nbsp; ![Licencia](https://img.shields.io/badge/licencia-propietaria-4a4a4a?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-10%2F11%20·%2064bit-0078D4?style=flat-square&logo=windows&logoColor=white) &nbsp; ![Versión](https://img.shields.io/badge/versión-3.2.0-c9a84c?style=flat-square) &nbsp; ![Licencia](https://img.shields.io/badge/licencia-propietaria-4a4a4a?style=flat-square)
 
 </div>
 
@@ -122,7 +122,11 @@ No requiere instalación de dependencias adicionales.
 
 | Versión | Fecha | Destacado |
 |:--|:--|:--|
+| [**3.2.0**](../../releases/tag/v3.2.0) | Sep 2026 | Maquetación: interior + portada en un solo flujo, portada con el editor de Promoción |
+| [**3.1.0**](../../releases/tag/v3.1.0) | Sep 2026 | Promoción para redes sociales y exportación del libro completa |
 | [**1.0.0**](../../releases/tag/v1.0.0) | Jul 2026 | Lanzamiento inicial de Havora |
+
+El detalle de cada versión está en [Releases](../../releases) y en [havorawb.github.io](https://havorawb.github.io/#changelog).
 
 ---
 
